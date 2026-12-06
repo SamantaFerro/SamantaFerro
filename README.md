@@ -19,15 +19,9 @@ Estudante de **Cibersegurança** focada em construir uma base sólida na prátic
 ---
 
 ### 🛠️ Ferramentas e Tecnologias
-![Linux](https://shields.io)
-![Kali](https://shields.io)
-![Python](https://shields.io)
-![Bash](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![HTML5](https://shields.io)
-![JavaScript](https://shields.io)
-
+* 🐧 **Sistemas & Segurança:** `Linux` • `Kali Linux` • `Metasploitable` • `Nmap` • `Medusa` • `Hydra`
+* 💻 **Linguagens & Automação:** `Python` • `Bash Script` • `HTML5` • `JavaScript`
+* 🗂️ **Versionamento:** `Git` • `GitHub`
 
 ---
 
