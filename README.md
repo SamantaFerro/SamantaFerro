@@ -19,20 +19,15 @@ Estudante de **Cibersegurança** focada em construir uma base sólida na prátic
 ---
 
 ### 🛠️ Ferramentas e Tecnologias
+![Linux](https://shields.io)
+![Kali](https://shields.io)
+![Python](https://shields.io)
+![Bash](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![HTML5](https://shields.io)
+![JavaScript](https://shields.io)
 
-<div align="left">
-  <img src="https://jsdelivr.net" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="javascript logo"  />
-</div>
 
 ---
 
