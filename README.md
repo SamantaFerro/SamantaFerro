@@ -25,4 +25,4 @@ Estudante de **Cibersegurança** focada em construir uma base sólida na prátic
 
 ---
 
-📫 Me acompanhe no LinkedIn: [Samanta Fèrro](www.linkedin.com/in/samanta-ferro) 
+📫 Me acompanhe no LinkedIn: [Samanta Fèrro](https://www.linkedin.com/in/samanta-ferro) 
